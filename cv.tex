@@ -49,6 +49,7 @@
 %----------------------------------------------------------------------------------------
 \usepackage{url}
 \usepackage{parskip} 	
+\usepackage{booktabs}
 
 %other packages for formatting
 \RequirePackage{color}
@@ -121,6 +122,12 @@
     \end{minipage}    
     }
 
+\newenvironment{award}{%
+  \begin{tabularx}{\linewidth}{@{}l r@{}}
+}{%
+  \end{tabularx}\vspace{0.6\baselineskip} % 항목 간격 자동 삽입
+}
+
 
 
 %----------------------------------------------------------------------------------------
@@ -144,7 +151,7 @@
 \begin{tabularx}{\linewidth}{@{} C @{}}
 \Huge{Irene Minhee Lee} \\[7.5pt]
 \href{https://github.com/ireneminhee}{\raisebox{-0.05\height}\faGithub\ ireneminhee} \ $|$ \ 
-\href{https://linkedin.com/in/username}{\raisebox{-0.05\height}\faLinkedin\ username} \ $|$ \ 
+\href{https://www.linkedin.com/in/ireneminhee522/}{\raisebox{-0.05\height}\faLinkedin\ ireneminee522} \ $|$ \ 
 \href{mailto:ireneminheelee522@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ ireneminheelee522@gmail.com} \ $|$ \ 
 \href{tel:+82-10-2321-4586}{\raisebox{-0.05\height}\faMobile \ +82-10-2321-4586} \\
 \end{tabularx}
@@ -155,85 +162,139 @@
 
 %Interests/ Keywords/ Summary
 \section{Research Interest}
-This CV can also be automatically complied and published using GitHub Actions. For details, \href{https://github.com/jitinnair1/autoCV}{click here}.
-
-%Experience
-\section{Work Experience}
-
-\begin{jobshort}{Research Assistant}{Mar – Apr 2025}
-Gastric Cancer Prediction
-\end{jobshort}
-
-\begin{jobshort}{Research Intern}{Jan – Feb 2025}
-Energy Intelligence Laboratory, Honam Regional Research Center, ETRI, Gwangju, South Korea
--long long line of blah blah that will wrap when the table fills the column width
-\end{jobshort}
-
-\begin{jobshort}{Administrator(Temporary)}{Dec 2022 -Jan 2023}
-International Cooperation Division, KOFST, Seoul, South Korea
-
-\end{jobshort}
-  
-%Awards
-\section{Awards \& Honors}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Some Project} & \hfill \href{https://some-link.com}{Link to Demo} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width}  \\
+\begin{itemize}[leftmargin=0em, label=, noitemsep]
+    \item Artificial Intelligence, Machine Learning
+    \item Physical AI, Embodied AI, Vision-Language-Action Models
+    \item Medical AI 
+\end{itemize}
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+\section{Technical Skills}
+\par\vspace{-0.1em}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+Programming & \normalsize{Python, R, SQL, Java, C, Flutter}\\
+Frameworks \& Tools & \normalsize{PyTorch, TensorFlow, scikit-learn, Hugging Face, Gradio, Optuna, Prophet, ROS}\\  
+Simulation & \normalsize{MuJoCo, Isaac Sim, Genesis}\\  
+Others & \normalsize{MS Office (Excel, PowerPoint, Word), Figma, laTex}\\  
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
 %	Language Proficiency
 %----------------------------------------------------------------------------------------
 \section{Language Proficiency}
+\par\vspace{-0.1em}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
 GRE &  \normalsize{Verbal 160, Quant 163, Writing 4.0 (Jun 2025)}\\
-TOEFL  &  \normalsize{105/120 (Sep 2025)}\\  
-  &  \normalsize{MyBestScores 110/120}\\ 
+TOEFL  &  \normalsize{105, MyBestScores 110 (Mar 2025)}\\  
 \end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%Experience
+%----------------------------------------------------------------------------------------
+\section{Work \& Research Experience}
+\begin{jobshort}{Research Assistant — Medical AI for Gastric Cancer Prediction}{Mar – Apr 2025}\\[-0.1\baselineskip]
+\textit{Advisor: Prof. Hyon Hee Kim, Dongduk Women’s University}, Seoul, South Korea
+\begin{itemize}[leftmargin=1em, label=-, noitemsep, topsep=0pt, before=\vspace{-0.4\baselineskip}]
+    \item Developed ML/DL models using National Health Insurance and Kangdong Hospital datasets
+    \item Transfer learning, hyperparameter tuning and comparative evaluation
+\end{itemize}
+\end{jobshort}
+
+\begin{jobshort}{Research Intern — ETRI}{Jan – Feb 2025}\\[-0.1\baselineskip]
+\textit{Energy Intelligence Laboratory, Honam Regional Research Center, ETRI}, Gwangju, South Korea
+\begin{itemize}[leftmargin=1em, label=-, noitemsep, topsep=0pt, before=\vspace{-0.4\baselineskip}]
+    \item Conducted research on LLM-based robotic intelligence
+    \item Operated Mobile ALOHA teleoperation robot for data collection
+    \item Built simulation environments using MuJoCo and Isaac Sim
+\end{itemize}
+\end{jobshort}
+
+\begin{jobshort}{Administrator(Temporary) — KOFST}{Dec 2022 -Jan 2023}\\[-0.1\baselineskip]
+\textit{International Cooperation Division, KOFST}, Seoul, South Korea
+\begin{itemize}[leftmargin=1em, label=-, noitemsep, topsep=0pt, before=\vspace{-0.4\baselineskip}]
+    \item Prepared and managed documentation for international cooperation initiatives
+\end{itemize}
+
+\end{jobshort}
+
+%----------------------------------------------------------------------------------------
+% Awards
+%----------------------------------------------------------------------------------------
+
+\section{Awards \& Honors}
+\begin{jobshort}{Excellence Award (₩1,500,000) — 2025 K-HTML Hackathon}{}
+\vspace{-1.6\baselineskip}
+\begin{itemize}[leftmargin=1em,  label=-, nosep]
+    \item Awarded by Dongdaemun-gu Office, Seoul, South Korea
+    \item Achievement publicized through university banners, covered in a university interview and reported in 6 media outlets, including JoongAng Ilbo
+\end{itemize}
+\end{jobshort}
+\begin{jobshort}{Grand Prize (₩1,000,000) — 2024 Youth Data Analysis \& Application Competition}{}
+\vspace{-1.6\baselineskip}
+\begin{itemize}[leftmargin=1em,  label=-, nosep]
+    \item Awarded by Korea Youth Work Agency
+\end{itemize}
+\end{jobshort}
+\begin{jobshort}{Bronze Prize (₩300,000) — 2024 Capstone Design Competition}{} 
+\vspace{-1.6\baselineskip}
+\begin{itemize}[leftmargin=1em,  label=-, nosep]
+    \item Awarded by Dongduk Women’s University
+\end{itemize}
+\end{jobshort}
+\begin{jobshort}{Scholarships: Total ₩13,715,900 for academic excellence}{}
+\vspace{-1.6\baselineskip}
+\begin{itemize}[leftmargin=1.25em,  label=-, nosep]
+    \item Awarded by Dongduk Women’s University
+\end{itemize}
+\end{jobshort}
+
+
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
 %----------------------------------------------------------------------------------------
 \section{Education}
+\par\vspace{-0.1em}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
 2021 - present & \textbf{Dongduk Women's University} \hfill \normalsize \\
 & \textbf{B.S. in Information and Statistics (Expected Feb 2026)} \hfill \normalsize (GPA: 4.07/4.5) \\
-& Academic Advisor: Prof. Hyon-Hee Kim \textbf{} \hfill \normalsize \\
-& Academic Scholarships Total awarded: 12,584,900  \textbf{} \hfill \normalsize \\
-&  \textbf{} \hfill \normalsize  \\
-2017 - 2020 & \textbf{Sookmyung Girl's HighSchool} \hfill  \\ 
+& - Academic advisor: Prof. Hyon Hee Kim \textbf{} \hfill \normalsize \\
+& - Achieved top 1–2 rank in major courses during junior and senior years \textbf{} \hfill \normalsize \\
+& - Relevant coursework: Object-oriented programming, Databases, Discrete mathematics, Data mining, Machine learning, Multivariate analysis, Regression analysis, Time series analysis, Linear algebra, Computer networks, Big data algorithms, Text mining\\
+\addlinespace[1ex]
+2017 - 2020 & \textbf{Sookmyung Girl's High School} \hfill  \\ 
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
 %	PUBLICATIONS
 %----------------------------------------------------------------------------------------
 \section{Publications \& Presentations}
-\begin{refsection}[citations.bib]
-\nocite{*}
-\printbibliography[heading=none]
-\end{refsection}
+\vspace{0.1em}
+\begin{enumerate}[label={[}\arabic*{]}, leftmargin=2em, itemindent=0em, labelsep=0em, align=left]
+    \item \textbf{Prediction of the number of sexual crimes in Seoul using a multiple linear regression model. }\href{http://bit.ly/3KpeSb0}{[Link~\faExternalLink*]} \\
+    In \textit{ACK Conference Proceedings}, 2024. \\
+    Da-Song Han, Hee-Jung Yang, Min-Hee Lee, Young-Won Lee, Hyon Hee Kim
+    \item \textbf{Be Kinder, Be Smarter (BKBS): A smart news platform based on generative AI chatbot for filter bubble mitigation. (under revision)} \\
+    In \textit{the Korean Society of Multimedia}, 2025. \\
+    Irene Minhee Lee, Juri Lee, Hyon Hee Kim
+\end{enumerate}
 
-%----------------------------------------------------------------------------------------
-%	SKILLS
-%----------------------------------------------------------------------------------------
-\section{Skills}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-Some Skills &  \normalsize{This, That, Some of this and that etc.}\\
-Some More Skills  &  \normalsize{Also some more of this, Some more that, And some of this and that etc.}\\  
-\end{tabularx}
+
 
 %----------------------------------------------------------------------------------------
 %	Certifications
 %----------------------------------------------------------------------------------------
 \section{Certifications}
+\par\vspace{-0.1em}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Big Data Analysis Engineer, Kdata, Korea (Jul 2025) &  \normalsize{}\\
-Level-2 Certificate of Social Survey Analyst, Statistics Korea (Dec 2024) &  \normalsize{}\\  
-Advanced Data Analytics Semi-Professional(ADsP), Kdata, Korea  (Nov 2024) &  \normalsize{}\\  
-Structured Query Language Developer(SQLD), Kdata, Korea (Sep 2024)  &  \normalsize{}\\ 
-ITQ PowerPoint (Grade A), Korea Productivity Center (Mar 2013)  &  \normalsize{}\\ 
+Big Data Analysis Engineer, Kdata, Korea (Jul 2025) \\
+Level-2 Certificate of Social Survey Analyst, Statistics Korea (Dec 2024)\\
+Advanced Data Analytics Semi-Professional(ADsP), Kdata, Korea  (Nov 2024)\\
+Structured Query Language Developer(SQLD), Kdata, Korea (Sep 2024)\\
+ITQ PowerPoint (Grade A), Korea Productivity Center (Mar 2013)\\ 
 \end{tabularx}
+
 
 \vfill
 \center{\footnotesize Last updated: \today}
